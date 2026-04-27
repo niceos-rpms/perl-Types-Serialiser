@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Types-Serialiser"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Types-Serialiser",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Types-Serialiser"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.01-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "dad95632c6cb057cedb91f091726d2f9efe1cc308f9b271c57ff65dda3d4464b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9da4168e39f27482e96a6aa346e2fd5c722253730168fa0d98bccc25d6eaab01"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Types-Serialiser@1.01-1",
+      "type": "library",
+      "version": "1.01-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d36713d49e169057806cb2f415aaee5f7e6d719719b5f77cf367a53f8d01bc93"
+        }
+      ],
+      "name": "Types-Serialiser-1.01.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/M/ML/MLEHMANN/Types-Serialiser-1.01.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Types-Serialiser-1.01.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Types-Serialiser"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Types-Serialiser",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Types-Serialiser"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.01-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "dad95632c6cb057cedb91f091726d2f9efe1cc308f9b271c57ff65dda3d4464b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9da4168e39f27482e96a6aa346e2fd5c722253730168fa0d98bccc25d6eaab01"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Types-Serialiser@1.01-1",
+      "type": "library",
+      "version": "1.01-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

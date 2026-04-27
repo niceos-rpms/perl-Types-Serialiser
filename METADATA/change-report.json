@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "perl-Types-Serialiser",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.01-1",
+        "old": "1.01-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "perl-Types-Serialiser",
+        "old": "perl-Types-Serialiser"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.01",
+        "old": "1.01"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "Types-Serialiser-1.01.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "dad95632c6cb057cedb91f091726d2f9efe1cc308f9b271c57ff65dda3d4464b",
+      "exists_in_core": true,
+      "new_sha256": "dad95632c6cb057cedb91f091726d2f9efe1cc308f9b271c57ff65dda3d4464b",
+      "old_lock_sha256": "dad95632c6cb057cedb91f091726d2f9efe1cc308f9b271c57ff65dda3d4464b"
+    },
+    "spec_file": "perl-Types-Serialiser.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "perl-Types-Serialiser",
+  "run_id": "20260427T175349Z"
+}

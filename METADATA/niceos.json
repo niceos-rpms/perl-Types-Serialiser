@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-types-serialiser:perl-types-serialiser:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(Carp)",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(common::sense)",
+      "perl(overload)"
+    ],
+    "Requires": [
+      "perl(Carp)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Types-Serialiser@1.01-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "9da4168e39f27482e96a6aa346e2fd5c722253730168fa0d98bccc25d6eaab01",
+  "metadata_format": 2,
+  "package_dir": "perl-Types-Serialiser",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Types-Serialiser.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Types-Serialiser-1.01.tar.gz",
+        "gost12": "be51a5dea4d8dd5e758f5510604ec7f580c65a9209f680891b7714c92158ce72",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Types-Serialiser-1.01.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/M/ML/MLEHMANN/Types-Serialiser-1.01.tar.gz",
+        "sha256": "d36713d49e169057806cb2f415aaee5f7e6d719719b5f77cf367a53f8d01bc93",
+        "size": 6486,
+        "token": "https://cpan.metacpan.org/authors/id/M/ML/MLEHMANN/Types-Serialiser-1.01.tar.gz",
+        "wanted": "Types-Serialiser-1.01.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.01-1",
+    "gost12": "9015813907441c807322cd7fb3a305f2242549097ef1a94331a7911becd68c66",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Types-Serialiser",
+    "preprocessed_sha256": "09b2bf3309d6f50cc936e5a3395d3cf52193fe3d33fabb3a43840424231bdbf4",
+    "release": "1",
+    "sha256": "dad95632c6cb057cedb91f091726d2f9efe1cc308f9b271c57ff65dda3d4464b",
+    "summary": "Simple data types for common serialization formats",
+    "url": "https://metacpan.org/release/Types-Serialiser",
+    "version": "1.01"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
